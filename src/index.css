@@ -1880,11 +1880,6 @@
     border-bottom-width: 1px;
   }
 
-  .border-b-2 {
-    border-bottom-style: var(--tw-border-style);
-    border-bottom-width: 2px;
-  }
-
   .border-l {
     border-left-style: var(--tw-border-style);
     border-left-width: 1px;
@@ -3163,26 +3158,6 @@
     fill: var(--color-yellow-400);
   }
 
-  .stroke-blue-500 {
-    stroke: var(--color-blue-500);
-  }
-
-  .stroke-gray-500 {
-    stroke: var(--color-gray-500);
-  }
-
-  .stroke-green-500 {
-    stroke: var(--color-green-500);
-  }
-
-  .stroke-orange-500 {
-    stroke: var(--color-orange-500);
-  }
-
-  .stroke-purple-500 {
-    stroke: var(--color-purple-500);
-  }
-
   .stroke-2 {
     stroke-width: 2px;
   }
@@ -3349,10 +3324,6 @@
 
   .pr-10 {
     padding-right: calc(var(--spacing) * 10);
-  }
-
-  .pb-2 {
-    padding-bottom: calc(var(--spacing) * 2);
   }
 
   .pb-3 {
@@ -3837,10 +3808,6 @@
     text-underline-offset: 4px;
   }
 
-  .placeholder-\[\#A6A7AA\]::placeholder {
-    color: #a6a7aa;
-  }
-
   .opacity-10 {
     opacity: .1;
   }
@@ -4175,12 +4142,6 @@
   }
 
   @media (hover: hover) {
-    .hover\:border-\[\#91040C\]:hover {
-      border-color: #91040c;
-    }
-  }
-
-  @media (hover: hover) {
     .hover\:border-\[\#91040C\]\/30:hover {
       border-color: oklab(41.465% .148077 .076634 / .3);
     }
@@ -4219,12 +4180,6 @@
   @media (hover: hover) {
     .hover\:bg-\[\#2BB673\]\/90:hover {
       background-color: oklab(68.8395% -.139603 .0602312 / .9);
-    }
-  }
-
-  @media (hover: hover) {
-    .hover\:bg-\[\#7a0309\]:hover {
-      background-color: #7a0309;
     }
   }
 
@@ -4626,11 +4581,6 @@
       outline-offset: 2px;
       outline: 2px solid #0000;
     }
-  }
-
-  .focus\:outline-none:focus {
-    --tw-outline-style: none;
-    outline-style: none;
   }
 
   .focus-visible\:border-ring:focus-visible {
